@@ -1,0 +1,122 @@
+[
+  {
+    "target_name": "arm-cortex-m4-standard",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m4 --configs standard --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m4-standard/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m4-standard/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "arm-cortex-m4-rgb565",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m4 --configs rgb565 --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m4-rgb565/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m4-rgb565/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "arm-cortex-m4-minimal",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m4 --configs minimal --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m4-minimal/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m4-minimal/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "arm-cortex-m0plus-standard",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m0plus --configs standard --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m0plus-standard/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m0plus-standard/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "arm-cortex-m0plus-rgb565",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m0plus --configs rgb565 --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m0plus-rgb565/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m0plus-rgb565/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "arm-cortex-m0plus-minimal",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu-rm/10.3-2021.10/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux.tar.bz2 | tar xj -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets arm-cortex-m0plus --configs minimal --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/arm-cortex-m0plus-minimal/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/arm-cortex-m0plus-minimal/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "xtensa-esp32-standard",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/xtensa-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/xtensa-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=\"-g -gdwarf-4\" tests/test_memory_usage/measure.py --targets xtensa-esp32 --configs standard --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/xtensa-esp32-standard/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/xtensa-esp32-standard/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "xtensa-esp32-rgb565",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/xtensa-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/xtensa-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=\"-g -gdwarf-4\" tests/test_memory_usage/measure.py --targets xtensa-esp32 --configs rgb565 --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/xtensa-esp32-rgb565/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/xtensa-esp32-rgb565/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "xtensa-esp32-minimal",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/xtensa-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/xtensa-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=\"-g -gdwarf-4\" tests/test_memory_usage/measure.py --targets xtensa-esp32 --configs minimal --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/xtensa-esp32-minimal/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/xtensa-esp32-minimal/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "riscv32-esp32c3-standard",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/riscv32-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/riscv32-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets riscv32-esp32c3 --configs standard --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/riscv32-esp32c3-standard/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/riscv32-esp32c3-standard/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "riscv32-esp32c3-rgb565",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/riscv32-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/riscv32-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets riscv32-esp32c3 --configs rgb565 --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/riscv32-esp32c3-rgb565/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/riscv32-esp32c3-rgb565/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "riscv32-esp32c3-minimal",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ninja-build && python3 -m pip install kconfiglib pcpp && mkdir -p \"$HOME/toolchain\" && curl -fsSL --retry 3 https://github.com/espressif/crosstool-NG/releases/download/esp-13.2.0_20230928/riscv32-esp-elf-13.2.0_20230928-x86_64-linux-gnu.tar.xz | tar xJ -C \"$HOME/toolchain\" && echo \"$HOME/toolchain/riscv32-esp-elf/bin\" >> \"$GITHUB_PATH\"",
+    "build_cmd": "CFLAGS=-g tests/test_memory_usage/measure.py --targets riscv32-esp32c3 --configs minimal --out tests/test_memory_usage/build/size-results.json",
+    "elf": "tests/test_memory_usage/build/riscv32-esp32c3-minimal/main",
+    "ld": "tests/test_memory_usage/common/link.ld",
+    "map_file": "tests/test_memory_usage/build/riscv32-esp32c3-minimal/flash_test.map",
+    "linker_vars": "",
+    "skip_sections": ""
+  }
+]
